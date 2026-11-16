@@ -10,7 +10,7 @@ Link do vídeo do Youtube:
 
 ## Diagrama de sequência
 
-<img width="100" height="100" alt="diagrama_de_sequencia" src="https://github.com/user-attachments/assets/8612e9ab-c1a5-4a0e-aac1-16fff64d2cd0" />
+<img width="350" height="350" alt="diagrama_de_sequencia" src="https://github.com/user-attachments/assets/8612e9ab-c1a5-4a0e-aac1-16fff64d2cd0" />
 
 ## Digrama de classes
 
