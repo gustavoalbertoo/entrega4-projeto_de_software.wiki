@@ -14,4 +14,7 @@ Link do vídeo do Youtube:
 
 ## Digrama de classes
 
+<img width="1000" height="1000" alt="DiagramaClasses" src="https://github.com/user-attachments/assets/dcc4bd48-eebd-42fb-82b7-e105a0816e27" />
+
+
 
