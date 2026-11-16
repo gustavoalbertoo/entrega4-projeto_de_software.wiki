@@ -6,7 +6,7 @@ Além do código, os arquivos png do diagrama de sequência e diagrama de classe
 
 Instruções para executar o aplicativo estão disponíveis no read-me.
 
-Link do vídeo do Youtube:
+Link do vídeo do Youtube: https://youtu.be/j7UlzHst_gQ
 
 ## Diagrama de sequência
 
